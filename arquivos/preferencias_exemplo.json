@@ -1,0 +1,6 @@
+{
+    "tipo": "Apartamento",
+    "quartos": 3,
+    "preco_min": 300000,
+    "preco_max": 900000
+}

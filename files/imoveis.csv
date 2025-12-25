@@ -1,0 +1,11 @@
+id,tipo,preco,quartos,banheiros,metragem,bairro,cidade,estado,latitude,longitude
+1,Apartamento,695000,2,2,78,Cabo Branco,João Pessoa,PB,-7.1409,-34.8235
+2,Apartamento,820000,3,3,110,Manaíra,João Pessoa,PB,-7.0953,-34.8427
+3,Casa,520000,3,2,95,Bancários,João Pessoa,PB,-7.1571,-34.8384
+4,Cobertura,1350000,4,4,180,Cabo Branco,João Pessoa,PB,-7.1409,-34.8235
+5,Studio,460000,1,1,42,Bessa,João Pessoa,PB,-7.0666,-34.8339
+6,Apartamento,980000,3,3,125,Tambaú,João Pessoa,PB,-7.1195,-34.8450
+7,Apartamento,730000,2,2,85,Tambaú,João Pessoa,PB,-7.1181,-34.8472
+8,Cobertura,1100000,4,4,160,Altiplano,João Pessoa,PB,-7.1229,-34.8322
+9,Apartamento,650000,2,2,72,Manaíra,João Pessoa,PB,-7.0926,-34.8411
+10,Casa,890000,3,3,130,Miramar,João Pessoa,PB,-7.1218,-34.8563
